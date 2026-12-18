@@ -1,11 +1,11 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 FROM ghcr.io/linuxserver/baseimage-alpine:3.24@sha256:d07ad0eb9e65feb40ded2125e17ad8e1b33228b3cf480567378c8042ef0a8b2d AS buildstage
 # renovate: datasource=github-release-attachments depName=jloutsch/kfxgen
-ARG MOD_VERSION=v5.24.0
-ARG PLUGIN_SHA256=d3af9398c8984f6afdd7c8623c2713fb2009ab4af7afd59be045ab2eed9aa5fa
+ARG MOD_VERSION=v5.25.0
+ARG PLUGIN_SHA256=5bd84db493e599915606673cfda02d909af013481d19fd6d771dc86ac0347714
 # renovate: datasource=github-releases depName=jloutsch/kfxgen
-ARG SOURCE_VERSION=v5.24.0
-ARG SOURCE_REV=7bfe173f5427838f1cde8bd31c6f4b11ad43c57e
+ARG SOURCE_VERSION=v5.25.0
+ARG SOURCE_REV=e318973db87a0ece18a511d7317926f5c4bec421
 RUN set -eu; version="${MOD_VERSION#v}"; \
     test "$MOD_VERSION" = "$SOURCE_VERSION"; \
     mkdir -p /root-layer/defaults/kfxgen; cd /root-layer/defaults/kfxgen; \
